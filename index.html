@@ -323,7 +323,7 @@
 			<footer id="footer" class="wrapper style1-alt">
 				<div class="inner">
 					<ul class="menu">
-						<li>&copy; 2025 HUMBLE HR LTD</li><li>All rights reserved.</li>
+						<li>&copy; <span class="js-year">2026</span> HUMBLE HR LTD</li><li>All rights reserved.</li>
 					</ul>
 					<ul class="menu">
 						<li>Incorporated in England & Wales</li><li>Elephant & Castle, London</li><li>Company Number 14706874</li>
@@ -341,5 +341,6 @@
 			<script src="assets/js/main.js"></script>
 			<script src="https://kit.fontawesome.com/61dc63a9cb.js" crossorigin="anonymous"></script>
 
-	</body>
+	<script>document.querySelectorAll('.js-year').forEach(function(e){e.textContent=new Date().getFullYear()})</script>
+</body>
 </html>
